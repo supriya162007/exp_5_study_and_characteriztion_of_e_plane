@@ -94,18 +94,7 @@ The two main-guide arms are symmetrical with respect to the auxiliary arm. If po
 
 ### CALCULATION
 
-**1. Power Division Difference ($\Delta P$):**
-
-
-$$\Delta P = \vert{}P_{\text{Port 1}} - P_{\text{Port 2}}\vert{} = \vert{}-3.2\text{ dB} - (-3.3\text{ dB})\vert{} = 0.1\text{ dB}$$
-
-
-*(Confirms nearly equal 3 dB power split into the two collinear arms)*
-
-**2. S-Matrix Representation (Experimental Magnitudes):**
-
-
-$$[S] = \begin{bmatrix}  0.17 & 0.78 & 0.69 \\  0.78 & 0.18 & -0.68 \\  0.69 & -0.68 & 0.27  \end{bmatrix}$$
+<img width="900" height="1600" alt="WhatsApp Image 2026-12-10 at 1 17 20 PM" src="https://github.com/user-attachments/assets/91c9c3e1-febd-49e6-b5b3-446955fd0952" />
 
 ---
 

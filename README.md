@@ -94,7 +94,8 @@ The two main-guide arms are symmetrical with respect to the auxiliary arm. If po
 
 ### CALCULATION
 
-<img width="900" height="1600" alt="WhatsApp Image 2026-12-10 at 1 17 20 PM" src="https://github.com/user-attachments/assets/91c9c3e1-febd-49e6-b5b3-446955fd0952" />
+<img width="1024" height="768" alt="image" src="https://github.com/user-attachments/assets/3eb48b36-6b3b-49ea-80a8-e4dae8c525b9" />
+
 
 ---
 
